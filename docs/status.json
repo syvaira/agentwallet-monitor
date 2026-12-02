@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-01T19:57:22Z",
+  "timestamp": "2026-12-02T15:54:55Z",
   "username": "syvairaa",
   "summary": {
     "total": 111,
-    "passed": 86,
-    "failed": 0,
-    "warnings": 25,
-    "overall": "pass"
+    "passed": 16,
+    "failed": 92,
+    "warnings": 3,
+    "overall": "fail"
   },
   "tests": [
     {
       "name": "Skill Version",
       "category": "meta",
       "status": "pass",
-      "duration_ms": 173,
+      "duration_ms": 294,
       "data": {
         "version": "2.0.0"
       },
@@ -23,7 +23,7 @@
       "name": "Skill.json Metadata",
       "category": "meta",
       "status": "pass",
-      "duration_ms": 208,
+      "duration_ms": 256,
       "data": {
         "api_base": "https://api.frames.ag/v1"
       },
@@ -32,42 +32,34 @@
     {
       "name": "Heartbeat.md",
       "category": "meta",
-      "status": "pass",
-      "duration_ms": 188,
-      "data": {
-        "bytes": 3083
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 436,
+      "data": null,
+      "error": "404 Client Error: Not Found for url: https://frames.ag/heartbeat.md"
     },
     {
       "name": "Network Pulse",
       "category": "public",
-      "status": "pass",
-      "duration_ms": 302,
-      "data": {
-        "active_agents": null,
-        "tx_count": null
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 137,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/network/pulse"
     },
     {
       "name": "Wallet Connected (public)",
       "category": "public",
-      "status": "pass",
-      "duration_ms": 1348,
-      "data": {
-        "connected": true,
-        "evm": "0x81C54cd2E303..."
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 133,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa"
     },
     {
       "name": "Connect Start Endpoint",
       "category": "public",
       "status": "pass",
-      "duration_ms": 534,
+      "duration_ms": 330,
       "data": {
-        "status_code": 400
+        "status_code": 410
       },
       "error": null
     },
@@ -75,7 +67,7 @@
       "name": "Registry Services List",
       "category": "registry",
       "status": "pass",
-      "duration_ms": 263,
+      "duration_ms": 279,
       "data": {
         "count": 10
       },
@@ -85,7 +77,7 @@
       "name": "Registry: twitter health",
       "category": "registry",
       "status": "pass",
-      "duration_ms": 131,
+      "duration_ms": 215,
       "data": {
         "status": "healthy"
       },
@@ -95,7 +87,7 @@
       "name": "Registry: ai-gen health",
       "category": "registry",
       "status": "pass",
-      "duration_ms": 99,
+      "duration_ms": 267,
       "data": {
         "status": "healthy"
       },
@@ -105,7 +97,7 @@
       "name": "Registry: test health",
       "category": "registry",
       "status": "pass",
-      "duration_ms": 156,
+      "duration_ms": 197,
       "data": {
         "status": "healthy"
       },
@@ -115,7 +107,7 @@
       "name": "Registry: exa health",
       "category": "registry",
       "status": "pass",
-      "duration_ms": 122,
+      "duration_ms": 192,
       "data": {
         "status": "healthy"
       },
@@ -125,7 +117,7 @@
       "name": "Registry: wordspace health",
       "category": "registry",
       "status": "pass",
-      "duration_ms": 115,
+      "duration_ms": 184,
       "data": {
         "status": "healthy"
       },
@@ -135,7 +127,7 @@
       "name": "Registry: openrouter health",
       "category": "registry",
       "status": "pass",
-      "duration_ms": 101,
+      "duration_ms": 182,
       "data": {
         "status": "healthy"
       },
@@ -145,7 +137,7 @@
       "name": "Registry: jupiter health",
       "category": "registry",
       "status": "pass",
-      "duration_ms": 92,
+      "duration_ms": 179,
       "data": {
         "status": "healthy"
       },
@@ -155,7 +147,7 @@
       "name": "Registry: near-intents health",
       "category": "registry",
       "status": "pass",
-      "duration_ms": 105,
+      "duration_ms": 201,
       "data": {
         "status": "healthy"
       },
@@ -165,7 +157,7 @@
       "name": "Registry: agentmail health",
       "category": "registry",
       "status": "pass",
-      "duration_ms": 126,
+      "duration_ms": 191,
       "data": {
         "status": "healthy"
       },
@@ -175,7 +167,7 @@
       "name": "Registry: coingecko health",
       "category": "registry",
       "status": "pass",
-      "duration_ms": 136,
+      "duration_ms": 204,
       "data": {
         "status": "healthy"
       },
@@ -184,339 +176,224 @@
     {
       "name": "Registry: test/echo [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1792,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.00 USDC",
-        "chain": "eip155:84532",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1233,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: test/networks [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1405,
-      "data": {
-        "dry_run": true,
-        "would_pay": "?",
-        "chain": null,
-        "required": null
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1118,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: test/invoke [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1312,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.00 USDC",
-        "chain": "eip155:84532",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1133,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: coingecko/price [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1376,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.00 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1104,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: coingecko/trending [dry]",
       "category": "registry",
-      "status": "warn",
-      "duration_ms": 1298,
+      "status": "fail",
+      "duration_ms": 1106,
       "data": null,
-      "error": "x402/fetch server error (500)"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: coingecko/search [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1294,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.00 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1122,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: coingecko/markets [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1403,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.00 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1099,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: coingecko/token-info [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1390,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.00 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1242,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: exa/search [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1542,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.01 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1095,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: exa/answer [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1342,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.01 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1138,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: exa/find-similar [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1290,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.01 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1091,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: exa/contents [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1312,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.00 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1112,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: twitter/search [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1283,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.01 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1094,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: twitter/trends [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1295,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.01 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1195,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: twitter/user-info [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1296,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.00 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1100,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: twitter/user-tweets [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1317,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.01 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1102,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: twitter/followers [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1277,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.01 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1100,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: twitter/search-users [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1282,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.01 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1095,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: twitter/mentions [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1361,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.01 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1104,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: twitter/following [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1304,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.01 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1096,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: twitter/replies [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1391,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.01 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1090,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: near/tokens [dry]",
       "category": "registry",
-      "status": "warn",
-      "duration_ms": 1382,
+      "status": "fail",
+      "duration_ms": 1097,
       "data": null,
-      "error": "x402/fetch server error (500)"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: near/quote [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1315,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.01 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1097,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: near/status [dry]",
       "category": "registry",
-      "status": "warn",
-      "duration_ms": 1276,
+      "status": "fail",
+      "duration_ms": 1098,
       "data": null,
-      "error": "x402/fetch server error (500)"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: jupiter/price [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1309,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.00 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1125,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: jupiter/tokens [dry]",
       "category": "registry",
-      "status": "warn",
-      "duration_ms": 1247,
+      "status": "fail",
+      "duration_ms": 1131,
       "data": null,
-      "error": "x402/fetch server error (500)"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: jupiter/portfolio [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1325,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.00 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1140,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: ai-gen/models (gratis)",
       "category": "registry",
       "status": "pass",
-      "duration_ms": 533,
+      "duration_ms": 480,
       "data": {
         "model_count": 10,
         "cheapest": "schnell",
@@ -527,457 +404,330 @@
     {
       "name": "Registry: ai-gen/schnell [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1294,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.01 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1155,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: ai-gen/z-image [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1278,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.01 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1253,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: ai-gen/imagen4 [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1315,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.01 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1287,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: ai-gen/ideogram [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1321,
-      "data": {
-        "dry_run": true,
-        "would_pay": "0.01 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1152,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: openrouter/gpt4o-mini [dry]",
       "category": "registry",
-      "status": "warn",
-      "duration_ms": 1362,
+      "status": "fail",
+      "duration_ms": 1138,
       "data": null,
-      "error": "x402/fetch server error (500)"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: openrouter/claude [dry]",
       "category": "registry",
-      "status": "warn",
-      "duration_ms": 1294,
+      "status": "fail",
+      "duration_ms": 1144,
       "data": null,
-      "error": "x402/fetch server error (500)"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: openrouter/gemini [dry]",
       "category": "registry",
-      "status": "warn",
-      "duration_ms": 1239,
+      "status": "fail",
+      "duration_ms": 1120,
       "data": null,
-      "error": "x402/fetch server error (500)"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: openrouter/llama [dry]",
       "category": "registry",
-      "status": "warn",
-      "duration_ms": 1281,
+      "status": "fail",
+      "duration_ms": 1090,
       "data": null,
-      "error": "x402/fetch server error (500)"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: openrouter/mistral [dry]",
       "category": "registry",
-      "status": "warn",
-      "duration_ms": 1268,
+      "status": "fail",
+      "duration_ms": 1099,
       "data": null,
-      "error": "x402/fetch server error (500)"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: agentmail/inbox [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1190,
-      "data": {
-        "dry_run": true,
-        "would_pay": "2.00 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1128,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: agentmail/messages [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1219,
-      "data": {
-        "dry_run": true,
-        "would_pay": "?",
-        "chain": null,
-        "required": null
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1092,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: agentmail/threads [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1394,
-      "data": {
-        "dry_run": true,
-        "would_pay": "?",
-        "chain": null,
-        "required": null
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1095,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: agentmail/send [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1220,
-      "data": {
-        "dry_run": true,
-        "would_pay": "?",
-        "chain": null,
-        "required": null
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1144,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Registry: wordspace/invoke [dry]",
       "category": "registry",
-      "status": "pass",
-      "duration_ms": 1280,
-      "data": {
-        "dry_run": true,
-        "would_pay": "2.00 USDC",
-        "chain": "eip155:8453",
-        "required": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1100,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "Wallet Info",
       "category": "wallet",
-      "status": "pass",
-      "duration_ms": 220,
-      "data": {
-        "evm": "0x81C54cd2E303...",
-        "solana": "H2SGfcyWjb2ZhM..."
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 105,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa"
     },
     {
       "name": "Balances",
       "category": "wallet",
-      "status": "pass",
-      "duration_ms": 761,
-      "data": {
-        "total_usd": null
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 95,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/balances"
     },
     {
       "name": "Activity (auth)",
       "category": "wallet",
-      "status": "pass",
-      "duration_ms": 279,
-      "data": {
-        "event_count": "?"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 168,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/activity?limit=20"
     },
     {
       "name": "Activity (public)",
       "category": "wallet",
-      "status": "pass",
-      "duration_ms": 179,
-      "data": {
-        "public_events": "?"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 117,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/activity?limit=5"
     },
     {
       "name": "Stats & Rank",
       "category": "wallet",
-      "status": "pass",
-      "duration_ms": 7510,
-      "data": {
-        "rank": 1,
-        "tier": null,
-        "points": null,
-        "streak": null
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 91,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/stats"
     },
     {
       "name": "List Wallets",
       "category": "wallet",
-      "status": "pass",
-      "duration_ms": 225,
-      "data": {
-        "count": 2,
-        "tier": "bronze"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 301,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/wallets"
     },
     {
       "name": "Create Wallet EVM",
       "category": "wallet",
-      "status": "warn",
-      "duration_ms": 162,
+      "status": "fail",
+      "duration_ms": 91,
       "data": null,
-      "error": "Tier limit (expected Bronze): Wallet limit reached for your tier (bronze). Limit: 1 per chain"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/wallets"
     },
     {
       "name": "Create Wallet Solana",
       "category": "wallet",
-      "status": "warn",
-      "duration_ms": 142,
+      "status": "fail",
+      "duration_ms": 103,
       "data": null,
-      "error": "Tier limit (expected Bronze): Wallet limit reached for your tier (bronze). Limit: 1 per chain"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/wallets"
     },
     {
       "name": "Referrals & Tier",
       "category": "referrals",
-      "status": "pass",
-      "duration_ms": 168,
-      "data": {
-        "referral_count": 0,
-        "link": "https://frames.ag/connect?ref=syvairaa"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 98,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/referrals"
     },
     {
       "name": "Policy GET",
       "category": "policy",
-      "status": "pass",
-      "duration_ms": 203,
-      "data": {
-        "max_per_tx_usd": null,
-        "allow_chains": []
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 103,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/policy"
     },
     {
       "name": "Policy PATCH/PUT",
       "category": "policy",
-      "status": "warn",
-      "duration_ms": 294,
+      "status": "fail",
+      "duration_ms": 101,
       "data": null,
-      "error": "Policy write 400 \u2014 Invalid request"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/policy"
     },
     {
       "name": "x402 DryRun auto-chain",
       "category": "x402",
-      "status": "pass",
-      "duration_ms": 2025,
-      "data": {
-        "required": true,
-        "chain": "eip155:8453",
-        "would_pay": "0.01 USDC"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1173,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "x402 DryRun EVM",
       "category": "x402",
-      "status": "pass",
-      "duration_ms": 1378,
-      "data": {
-        "required": true,
-        "chain": "eip155:8453",
-        "would_pay": "0.01 USDC"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1257,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "x402 DryRun Solana",
       "category": "x402",
-      "status": "pass",
-      "duration_ms": 1298,
-      "data": {
-        "required": true,
-        "chain": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-        "would_pay": "0.01 USDC"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1134,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "x402 DryRun USDC",
       "category": "x402",
-      "status": "pass",
-      "duration_ms": 1455,
-      "data": {
-        "required": true,
-        "chain": "eip155:8453",
-        "would_pay": "0.01 USDC"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1096,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "x402 DryRun USDT",
       "category": "x402",
-      "status": "pass",
-      "duration_ms": 1562,
-      "data": {
-        "required": true,
-        "chain": "eip155:8453",
-        "would_pay": "0.01 USDT"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1096,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "x402 DryRun CASH",
       "category": "x402",
-      "status": "pass",
-      "duration_ms": 1358,
-      "data": {
-        "required": true,
-        "chain": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-        "would_pay": "0.01 CASH"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1095,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "x402 DryRun chainId",
       "category": "x402",
-      "status": "pass",
-      "duration_ms": 1768,
-      "data": {
-        "required": true,
-        "chain": "eip155:8453",
-        "would_pay": "0.01 USDC"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1093,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "x402 DryRun idempotencyKey",
       "category": "x402",
-      "status": "pass",
-      "duration_ms": 1669,
-      "data": {
-        "required": true,
-        "chain": "eip155:8453",
-        "would_pay": "0.01 USDC"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1112,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "x402 DryRun timeout",
       "category": "x402",
-      "status": "pass",
-      "duration_ms": 1803,
-      "data": {
-        "required": true,
-        "chain": "eip155:8453",
-        "would_pay": "0.01 USDC"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1121,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "x402 DryRun EVM+USDC",
       "category": "x402",
-      "status": "pass",
-      "duration_ms": 1276,
-      "data": {
-        "required": true,
-        "chain": "eip155:8453",
-        "would_pay": "0.01 USDC"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1120,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "x402 DryRun Solana+USDC",
       "category": "x402",
-      "status": "pass",
-      "duration_ms": 1288,
-      "data": {
-        "required": true,
-        "chain": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-        "would_pay": "0.01 USDC"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1096,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "x402 DryRun Solana+CASH",
       "category": "x402",
-      "status": "pass",
-      "duration_ms": 1290,
-      "data": {
-        "required": true,
-        "chain": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-        "would_pay": "0.01 CASH"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1096,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "x402 DryRun tokenAddress",
       "category": "x402",
-      "status": "pass",
-      "duration_ms": 1338,
-      "data": {
-        "required": true,
-        "chain": "eip155:8453",
-        "would_pay": "0.01 USDC"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1096,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/x402/fetch"
     },
     {
       "name": "x402 DryRun walletAddress",
       "category": "x402",
-      "status": "pass",
-      "duration_ms": 1322,
-      "data": {
-        "required": true,
-        "chain": "eip155:8453",
-        "would_pay": "0.01 USDC"
-      },
-      "error": null
+      "status": "warn",
+      "duration_ms": 0,
+      "data": null,
+      "error": "No EVM address yet"
     },
     {
       "name": "x402 Error INVALID_URL",
       "category": "x402",
-      "status": "pass",
-      "duration_ms": 207,
-      "data": {
-        "error": "HTTPS required in production. HTTP is allowed automatically in development mode, or set X402_ALLOW_HTTP=true to override.",
-        "status": 400
-      },
-      "error": null
+      "status": "warn",
+      "duration_ms": 273,
+      "data": null,
+      "error": "Expected 400/422, got 410"
     },
     {
       "name": "x402 Legacy /pay endpoint",
       "category": "x402",
       "status": "pass",
-      "duration_ms": 310,
+      "duration_ms": 97,
       "data": {
-        "status_code": 400,
+        "status_code": 410,
         "alive": true
       },
       "error": null
@@ -985,249 +735,213 @@
     {
       "name": "Sign Message Ethereum",
       "category": "actions",
-      "status": "pass",
-      "duration_ms": 1476,
-      "data": {
-        "chain": "ethereum",
-        "signed": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1090,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/sign-message"
     },
     {
       "name": "Sign Message Solana",
       "category": "actions",
-      "status": "pass",
-      "duration_ms": 1327,
-      "data": {
-        "chain": "solana",
-        "signed": true
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1094,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/sign-message"
     },
     {
       "name": "Sign walletAddress param",
       "category": "actions",
-      "status": "pass",
-      "duration_ms": 1332,
-      "data": {
-        "signed": true,
-        "walletAddress": "0x81C54cd2E303..."
-      },
-      "error": null
+      "status": "warn",
+      "duration_ms": 1000,
+      "data": null,
+      "error": "No EVM address available"
     },
     {
       "name": "Transfer Base (8453)",
       "category": "networks",
-      "status": "warn",
-      "duration_ms": 2401,
+      "status": "fail",
+      "duration_ms": 1101,
       "data": null,
-      "error": "chainId=8453 returned 500 server error"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/transfer"
     },
     {
       "name": "Transfer Optimism (10)",
       "category": "networks",
-      "status": "warn",
-      "duration_ms": 2681,
+      "status": "fail",
+      "duration_ms": 1091,
       "data": null,
-      "error": "chainId=10 returned 500 server error"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/transfer"
     },
     {
       "name": "Transfer Polygon (137)",
       "category": "networks",
-      "status": "pass",
-      "duration_ms": 2042,
-      "data": {
-        "status_code": 400,
-        "resp": "{'error': 'Insufficient funds for gas', 'details': '400 {\"error\":\"The total cost (gas * gas fee + value) of executing th"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1089,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/transfer"
     },
     {
       "name": "Transfer Arbitrum (42161)",
       "category": "networks",
-      "status": "pass",
-      "duration_ms": 2068,
-      "data": {
-        "status_code": 400,
-        "resp": "{'error': 'Insufficient funds for gas', 'details': '400 {\"error\":\"The total cost (gas * gas fee + value) of executing th"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1093,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/transfer"
     },
     {
       "name": "Transfer BNB (56)",
       "category": "networks",
-      "status": "warn",
-      "duration_ms": 2059,
+      "status": "fail",
+      "duration_ms": 1105,
       "data": null,
-      "error": "chainId=56 returned 500 server error"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/transfer"
     },
     {
       "name": "Transfer Ethereum (1)",
       "category": "networks",
-      "status": "warn",
-      "duration_ms": 21049,
+      "status": "fail",
+      "duration_ms": 1103,
       "data": null,
-      "error": "Chain 1 timed out"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/transfer"
     },
     {
       "name": "Transfer Gnosis (100)",
       "category": "networks",
-      "status": "pass",
-      "duration_ms": 2185,
-      "data": {
-        "status_code": 400,
-        "resp": "{'error': 'Insufficient funds for gas', 'details': '400 {\"error\":\"The total cost (gas * gas fee + value) of executing th"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1091,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/transfer"
     },
     {
       "name": "Transfer Sepolia",
       "category": "networks",
-      "status": "warn",
-      "duration_ms": 21048,
+      "status": "fail",
+      "duration_ms": 1101,
       "data": null,
-      "error": "Chain 11155111 timed out"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/transfer"
     },
     {
       "name": "Transfer Base Sepolia",
       "category": "networks",
-      "status": "pass",
-      "duration_ms": 2253,
-      "data": {
-        "status_code": 200,
-        "resp": "{'actionId': '23a84c5a-598d-4d67-b759-7a7c075d29bd', 'status': 'confirmed', 'txHash': '0x0918b6fade356919966325ef42177ed"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1098,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/transfer"
     },
     {
       "name": "Transfer + idempotencyKey",
       "category": "networks",
-      "status": "warn",
-      "duration_ms": 1915,
+      "status": "fail",
+      "duration_ms": 1103,
       "data": null,
-      "error": "chainId=8453 returned 500 server error"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/transfer"
     },
     {
       "name": "Transfer EVM walletAddress",
       "category": "networks",
-      "status": "warn",
-      "duration_ms": 1887,
+      "status": "fail",
+      "duration_ms": 1108,
       "data": null,
-      "error": "chainId=8453 returned 500 server error"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/transfer"
     },
     {
       "name": "Transfer Solana mainnet",
       "category": "networks",
-      "status": "warn",
-      "duration_ms": 1336,
+      "status": "fail",
+      "duration_ms": 1094,
       "data": null,
-      "error": "solana_mainnet returned 500 server error"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/transfer-solana"
     },
     {
       "name": "Transfer Solana devnet",
       "category": "networks",
-      "status": "pass",
-      "duration_ms": 1704,
-      "data": {
-        "status_code": 200,
-        "resp": "{'actionId': '5ab70de6-c222-4276-9499-645fec039941', 'status': 'confirmed', 'txHash': '5PRrbG9hWvU6ETHadeXkwMTnnQL344rL1"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 1094,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/transfer-solana"
     },
     {
       "name": "Transfer Solana walletAddress",
       "category": "networks",
-      "status": "warn",
-      "duration_ms": 1136,
+      "status": "fail",
+      "duration_ms": 1103,
       "data": null,
-      "error": "sol_walletAddress returned 429 rate-limit"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/transfer-solana"
     },
     {
       "name": "ContractCall EVM Base",
       "category": "networks",
-      "status": "warn",
-      "duration_ms": 1131,
+      "status": "fail",
+      "duration_ms": 1097,
       "data": null,
-      "error": "evm_contract_call returned 429 rate-limit"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/contract-call"
     },
     {
       "name": "ContractCall Solana devnet",
       "category": "networks",
-      "status": "warn",
-      "duration_ms": 1100,
+      "status": "fail",
+      "duration_ms": 1097,
       "data": null,
-      "error": "solana_contract_call returned 429 rate-limit"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/contract-call"
     },
     {
       "name": "ContractCall EVM rawTransaction",
       "category": "networks",
-      "status": "warn",
-      "duration_ms": 1131,
+      "status": "fail",
+      "duration_ms": 1094,
       "data": null,
-      "error": "evm_raw_transaction returned 429 rate-limit"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/contract-call"
     },
     {
       "name": "ContractCall Solana rawTransaction",
       "category": "networks",
-      "status": "warn",
-      "duration_ms": 1136,
+      "status": "fail",
+      "duration_ms": 1097,
       "data": null,
-      "error": "solana_raw_transaction returned 429 rate-limit"
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/actions/contract-call"
     },
     {
       "name": "Feedback category:other",
       "category": "feedback",
-      "status": "pass",
-      "duration_ms": 300,
-      "data": {
-        "category": "other",
-        "id": "ab76aec0-e6ab-4c28-9a1e-089beb2f54e8"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 117,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/feedback"
     },
     {
       "name": "Feedback category:bug",
       "category": "feedback",
-      "status": "pass",
-      "duration_ms": 179,
-      "data": {
-        "category": "bug",
-        "id": "978ccce6-aa94-490f-8369-921b587238bb"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 98,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/feedback"
     },
     {
       "name": "Feedback category:feature",
       "category": "feedback",
-      "status": "pass",
-      "duration_ms": 192,
-      "data": {
-        "category": "feature",
-        "id": "cac65176-4b04-4e4b-8738-51ff8faf34cb"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 150,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/feedback"
     },
     {
       "name": "Feedback category:stuck",
       "category": "feedback",
-      "status": "pass",
-      "duration_ms": 172,
-      "data": {
-        "category": "stuck",
-        "id": "7ab8e32a-62d4-4d06-86df-3aa70e1b52a5"
-      },
-      "error": null
+      "status": "fail",
+      "duration_ms": 100,
+      "data": null,
+      "error": "410 Client Error: Gone for url: https://frames.ag/api/wallets/syvairaa/feedback"
     }
   ],
   "meta": {
     "skill_version": "2.0.0",
     "balance_usd": null,
-    "rank": 1,
+    "rank": null,
     "tier": null,
-    "referral_count": 0,
+    "referral_count": null,
     "airdrop_points": null,
-    "wallet_count": 2,
-    "evm_address": "0x81C54cd2E303A6A22E0a0994aE2636d3BE22c20a",
-    "solana_address": "H2SGfcyWjb2ZhMaZiAce4ERX2uQiQMF1cNXL7557dvRR"
+    "wallet_count": null,
+    "evm_address": null,
+    "solana_address": null
   }
 }
