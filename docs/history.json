@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-23T01:32:51Z",
+    "passed": 16,
+    "failed": 92,
+    "warnings": 3,
+    "overall": "fail",
+    "rank": null,
+    "zero_spend": true
+  },
+  {
     "timestamp": "2026-12-22T21:27:48Z",
     "passed": 16,
     "failed": 92,
@@ -886,15 +895,6 @@
     "passed": 82,
     "failed": 0,
     "warnings": 29,
-    "overall": "pass",
-    "rank": 1,
-    "zero_spend": true
-  },
-  {
-    "timestamp": "2026-11-18T09:04:59Z",
-    "passed": 87,
-    "failed": 0,
-    "warnings": 24,
     "overall": "pass",
     "rank": 1,
     "zero_spend": true
